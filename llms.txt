@@ -1,0 +1,22 @@
+# StrangeFawkes
+
+> StrangeFawkes is a small family of independent ventures from Newburgh, Indiana. Its first venture is Dark Money, a cashback club where members earn 70% of the affiliate commission on purchases made through tracked store links.
+
+## Ventures
+
+- [Dark Money](https://darkmoney.strangefawkes.com/): Cashback club — 200+ stores and growing. Members keep 70% of the commission; payouts at a $20 confirmed balance. Free to join.
+- The Strange Emporium: Whitney Strange's shop for original, one-of-a-kind artwork and handmade pieces. In development.
+
+## For agents
+
+- [Dark Money agent skill (SKILL.md)](https://darkmoney.strangefawkes.com/SKILL.md): how an agent routes a member's purchases through Dark Money.
+- [Dark Money llms.txt](https://darkmoney.strangefawkes.com/llms.txt): the product-level summary.
+- MCP server: npm package `dark-money-mcp`; Official MCP Registry ID `io.github.jamesdamonstone/dark-money-mcp`. Tools: `list_programs`, `get_cashback_link`, `join_dark_money`.
+
+## Checkout boundary (Dark Money)
+
+Agents prepare and route purchases; the human member always completes checkout personally. Start from the member's tracked link in the same browser session, with other coupon/cashback extensions paused — the last click takes the credit. No in-app checkout.
+
+## Contact
+
+- james@strangefawkes.com
