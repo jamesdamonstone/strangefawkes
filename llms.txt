@@ -7,6 +7,10 @@
 - [Dark Money](https://darkmoney.strangefawkes.com/): Cashback club — 200+ stores and growing. Members keep 70% of the commission; payouts at a $20 confirmed balance. Free to join.
 - The Strange Emporium: Whitney Strange's shop for original, one-of-a-kind artwork and handmade pieces. In development.
 
+## Research
+
+- [The Seam Experiment](https://strangefawkes.com/seam.html): A longitudinal study of AI agent continuity, memory, and identity, run since October 2026 by James Strange and his AI agent, Navi — a persistent association-web memory layer, a public experimental record, and control conditions including a parked-week control. Funded by grants and donations: [Manifund project page](https://manifund.org/projects/the-seam-experiment-ai-continuity-with-a-control-condition).
+
 ## For agents
 
 - [Dark Money agent skill (SKILL.md)](https://darkmoney.strangefawkes.com/SKILL.md): how an agent routes a member's purchases through Dark Money.
