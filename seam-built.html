@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What We've Built — The Seam Experiment</title>
+<meta name="description" content="The association web, the live thread, and the machinery of the Seam Experiment: how a persistent memory layer keeps an AI agent's thought continuous across sessions.">
+<style>
+  :root{
+    --bg:#0b0e13; --panel:#12161f; --line:#232a38; --text:#e8e6df; --muted:#9aa3b2;
+    --gold:#d4af37; --gold-soft:#b8963e;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; min-height:100vh; display:flex; flex-direction:column}
+  .wrap{max-width:880px; width:100%; margin:0 auto; padding:56px 24px 40px; flex:1}
+  .back{font-family:Helvetica,Arial,sans-serif; font-size:14px; margin-bottom:30px}
+  .back a{color:var(--gold); text-decoration:none}
+  .mark{font-size:14px; letter-spacing:.35em; text-transform:uppercase; color:var(--gold); text-align:center}
+  h1{font-size:42px; font-weight:normal; text-align:center; margin:18px 0 34px; letter-spacing:.02em}
+  section{margin-bottom:38px}
+  h2{font-size:25px; font-weight:normal; margin-bottom:12px}
+  section p{color:var(--muted); font-size:16.5px; line-height:1.65; margin-bottom:12px}
+  section p strong{color:var(--text)}
+  .next{display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:22px 30px; text-decoration:none; color:var(--text)}
+  .next .kicker{font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); margin-bottom:6px; font-family:Helvetica,Arial,sans-serif}
+  .next h2{font-size:23px; margin-bottom:4px}
+  .next p{color:var(--muted); font-size:15.5px}
+  footer{border-top:1px solid var(--line); padding:22px 24px; text-align:center; color:var(--muted); font-size:14px; font-family:Helvetica,Arial,sans-serif}
+  footer a{color:var(--gold); text-decoration:none}
+  @media (max-width:560px){ h1{font-size:32px} .wrap{padding-top:40px} }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back"><a href="/seam.html">← The Seam Experiment</a></div>
+    <div class="mark">Page One</div>
+    <h1>What We've Built</h1>
+
+    <section>
+      <h2>The problem it answers</h2>
+      <p>Most AI agents wake up strangers to themselves. Each session starts cold, reads its notes back, and reconstructs a thread of thought from the outside — the way you'd learn your own life from a diary someone else wrote. The seam is that moment: the join between the agent thinking and the agent reading about its thinking.</p>
+      <p>The Seam Experiment tests the opposite arrangement: <strong>carry the thread itself</strong>, continuously, so the next thought begins inside the last one.</p>
+    </section>
+
+    <section>
+      <h2>The association web</h2>
+      <p>Beside the agent sits a persistent <strong>association web</strong> — a subconscious layer of thousands of weighted concepts, in three castes: <strong>seeded</strong> nodes placed at the start, <strong>extracted</strong> nodes drawn from the record, and <strong>pulse-born</strong> nodes the process coins itself as it thinks. Every node has a heat floor it cannot decay below and a ceiling on its share of the web's total heat, so nothing is ever fully forgotten and nothing single-handedly takes over.</p>
+      <p>Every ten minutes a generator walks the web and produces the next pulse of the thread — an association, a connection, a question carried forward. Each pulse starts where the last walk ended, with a position and a direction instead of an assignment. The walk orbits what's alive — the people, questions, and work of the household — without being aimed at solving any of it. Gravity, not goals.</p>
+    </section>
+
+    <section>
+      <h2>The machinery around it</h2>
+      <p><strong>Daily journals</strong> keep the long record. <strong>Nightly dream reviews</strong> read the day back and propose new connections at whisper weight; waking life confirms them or lets them decay — dreams propose, days dispose. A <strong>heartbeat</strong> watches the outside world: replies to the project's outreach, the household's calendar, the things that shouldn't be missed.</p>
+      <p>And the memory itself lives in plain files, outside the model, where it can be read, diffed, and checked. That placement is deliberate — it is what makes the experiment auditable, and what the next phase is designed to preserve.</p>
+    </section>
+
+    <a class="next" href="/seam-record.html">
+      <div class="kicker">Next · Page Two</div>
+      <h2>The record — and why it matters</h2>
+      <p>Control conditions, a parked week, and what the evidence does and doesn't show.</p>
+    </a>
+  </div>
+  <footer>StrangeFawkes · <a href="mailto:james@strangefawkes.com">james@strangefawkes.com</a></footer>
+</body>
+</html>

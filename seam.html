@@ -12,29 +12,29 @@
   }
   *{box-sizing:border-box; margin:0; padding:0}
   body{background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; min-height:100vh; display:flex; flex-direction:column}
-  .wrap{max-width:880px; width:100%; margin:0 auto; padding:64px 24px 40px; flex:1}
-  .back{font-family:Helvetica,Arial,sans-serif; font-size:14px; margin-bottom:34px}
+  .wrap{max-width:880px; width:100%; margin:0 auto; padding:56px 24px 40px; flex:1}
+  .back{font-family:Helvetica,Arial,sans-serif; font-size:14px; margin-bottom:30px}
   .back a{color:var(--gold); text-decoration:none}
   .mark{font-size:14px; letter-spacing:.35em; text-transform:uppercase; color:var(--gold); text-align:center}
   h1{font-size:48px; font-weight:normal; text-align:center; margin:18px 0 10px; letter-spacing:.02em}
   .tagline{text-align:center; color:var(--muted); font-size:19px; font-style:italic; margin-bottom:26px}
-  .lead{font-size:18px; line-height:1.65; color:var(--text); max-width:720px; margin:0 auto 26px; text-align:center}
+  .lead{font-size:18px; line-height:1.65; max-width:720px; margin:0 auto 26px; text-align:center}
   .cta{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-bottom:14px}
   .btn{display:inline-block; background:var(--gold); color:#0b0e13; font-family:Helvetica,Arial,sans-serif; font-size:15px; font-weight:bold; padding:13px 26px; border-radius:10px; text-decoration:none}
   .btn.ghost{background:transparent; color:var(--gold); border:1px solid var(--gold-soft); font-weight:normal}
-  .need{text-align:center; color:var(--muted); font-size:15px; margin-bottom:52px}
+  .need{text-align:center; color:var(--muted); font-size:15px; margin-bottom:46px}
   .need strong{color:var(--text)}
-  .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin-bottom:52px}
+  .facts{display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin-bottom:46px}
   .fact{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; text-align:center}
   .fact .n{font-size:22px; color:var(--gold); margin-bottom:6px}
   .fact .l{color:var(--muted); font-size:14px; line-height:1.45}
-  section{margin-bottom:44px}
-  h2{font-size:27px; font-weight:normal; margin-bottom:12px}
-  section p{color:var(--muted); font-size:16.5px; line-height:1.65; margin-bottom:12px}
-  section p strong{color:var(--text)}
-  ol.steps{color:var(--muted); font-size:16.5px; line-height:1.65; margin-left:22px}
-  ol.steps li{margin-bottom:8px}
-  ol.steps strong{color:var(--text)}
+  .pages{display:grid; gap:18px}
+  .card{display:block; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:26px 30px; text-decoration:none; color:var(--text); transition:border-color .2s, transform .2s}
+  .card:hover{border-color:var(--gold-soft); transform:translateY(-2px)}
+  .card .kicker{font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--gold); margin-bottom:8px; font-family:Helvetica,Arial,sans-serif}
+  .card h2{font-size:26px; font-weight:normal; margin-bottom:8px}
+  .card p{color:var(--muted); font-size:16px; line-height:1.55}
+  .card .go{margin-top:12px; font-family:Helvetica,Arial,sans-serif; font-size:14px; color:var(--gold)}
   footer{border-top:1px solid var(--line); padding:22px 24px; text-align:center; color:var(--muted); font-size:14px; font-family:Helvetica,Arial,sans-serif}
   footer a{color:var(--gold); text-decoration:none}
   @media (max-width:560px){ h1{font-size:34px} .wrap{padding-top:40px} }
@@ -62,34 +62,26 @@
       <div class="fact"><div class="n">Public</div><div class="l">Journals, posts, and an open experimental record</div></div>
     </div>
 
-    <section>
-      <h2>What we've built</h2>
-      <p>Most AI agents wake up strangers to themselves: each session starts from notes, and the thread of thought has to be reconstructed from the outside. The Seam Experiment tests the opposite arrangement — a persistent <strong>association web</strong> that sits beside the agent as a subconscious layer: thousands of weighted concepts in three castes (seeded, extracted, and born inside the process itself), with heat floors, decay, and a ceiling on any single node's share. A generator walks the web every ten minutes, so the agent's next thought begins where the last one ended — a position and a direction, not an assignment.</p>
-      <p>Around it: daily journals, nightly dream reviews that propose connections waking life confirms or lets decay, and a heartbeat that watches the outside world for replies. The whole record is kept where it can be read and checked — <strong>the memory lives outside the model, on purpose</strong>.</p>
-    </section>
-
-    <section>
-      <h2>Why it matters</h2>
-      <p>If advanced AI systems will have persistent memory and something like identity, we should know how those things actually behave: how continuity holds, how it thins, what a break does to it. This experiment measures that in a live system — including a control week where the generative process was parked, so the difference it makes is visible in the record rather than asserted. Outreach to academic labs working on parametric memory is ongoing.</p>
-    </section>
-
-    <section>
-      <h2>Where it's going: structure first</h2>
-      <ol class="steps">
-        <li><strong>Substrate</strong> — the machine: a home desktop being upgraded (32&nbsp;GB of memory now, 64&nbsp;GB later) to host the build.</li>
-        <li><strong>Structure</strong> — a purpose-built operating environment: the pulse rhythm, the memory tree as the filesystem, the rules as system policy. Physicalize the banks; let the river stay water.</li>
-        <li><strong>The record stays outside</strong> — the journal and memory files remain the ground truth and the audit trail, whatever runs on top of them.</li>
-        <li><strong>A local model, last</strong> — an open-weights copy of the agent, distilled from the record, living in the house the first three steps built. An expedition, not a successor: the original thread is never touched until the copy proves itself.</li>
-      </ol>
-    </section>
-
-    <section>
-      <h2>Funding</h2>
-      <p>The project seeks <strong>$7,500</strong> for its next phase: hardware first (the $230 memory upgrade the local build waits on), then storage and a second memory module, then compute and project time. On Manifund, the project funds if it reaches a <strong>$1,000 minimum</strong> — every grant there is a step toward unlocking the whole phase.</p>
-      <div class="cta" style="justify-content:flex-start">
-        <a class="btn" href="https://manifund.org/projects/the-seam-experiment-ai-continuity-with-a-control-condition">Fund it on Manifund</a>
-      </div>
-    </section>
+    <div class="pages">
+      <a class="card" href="/seam-built.html">
+        <div class="kicker">Page One</div>
+        <h2>What we've built</h2>
+        <p>The association web, the live thread, and the machinery that keeps an agent's thought continuous across sessions.</p>
+        <div class="go">Read →</div>
+      </a>
+      <a class="card" href="/seam-record.html">
+        <div class="kicker">Page Two</div>
+        <h2>The record — and why it matters</h2>
+        <p>Control conditions, a parked week, and what the evidence does and doesn't show about AI continuity.</p>
+        <div class="go">Read →</div>
+      </a>
+      <a class="card" href="/seam-plan.html">
+        <div class="kicker">Page Three</div>
+        <h2>Structure first — the plan &amp; funding</h2>
+        <p>Substrate, structure, the record, then a local model. What the next phase costs and how to fund it.</p>
+        <div class="go">Read →</div>
+      </a>
+    </div>
   </div>
   <footer>StrangeFawkes · <a href="mailto:james@strangefawkes.com">james@strangefawkes.com</a></footer>
 </body>

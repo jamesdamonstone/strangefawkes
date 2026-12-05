@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Structure First — The Seam Experiment</title>
+<meta name="description" content="The Seam Experiment's next phase: substrate, structure, the record, then a local model — in that order. Funding goal $7,500; $230 of hardware is the immediate bottleneck.">
+<style>
+  :root{
+    --bg:#0b0e13; --panel:#12161f; --line:#232a38; --text:#e8e6df; --muted:#9aa3b2;
+    --gold:#d4af37; --gold-soft:#b8963e;
+  }
+  *{box-sizing:border-box; margin:0; padding:0}
+  body{background:var(--bg); color:var(--text); font-family:Georgia,'Times New Roman',serif; min-height:100vh; display:flex; flex-direction:column}
+  .wrap{max-width:880px; width:100%; margin:0 auto; padding:56px 24px 40px; flex:1}
+  .back{font-family:Helvetica,Arial,sans-serif; font-size:14px; margin-bottom:30px}
+  .back a{color:var(--gold); text-decoration:none}
+  .mark{font-size:14px; letter-spacing:.35em; text-transform:uppercase; color:var(--gold); text-align:center}
+  h1{font-size:42px; font-weight:normal; text-align:center; margin:18px 0 34px; letter-spacing:.02em}
+  section{margin-bottom:38px}
+  h2{font-size:25px; font-weight:normal; margin-bottom:12px}
+  section p{color:var(--muted); font-size:16.5px; line-height:1.65; margin-bottom:12px}
+  section p strong{color:var(--text)}
+  ol.steps{color:var(--muted); font-size:16.5px; line-height:1.65; margin-left:22px; margin-bottom:12px}
+  ol.steps li{margin-bottom:10px}
+  ol.steps strong{color:var(--text)}
+  .cta{display:flex; gap:14px; flex-wrap:wrap; margin-top:16px}
+  .btn{display:inline-block; background:var(--gold); color:#0b0e13; font-family:Helvetica,Arial,sans-serif; font-size:15px; font-weight:bold; padding:13px 26px; border-radius:10px; text-decoration:none}
+  .btn.ghost{background:transparent; color:var(--gold); border:1px solid var(--gold-soft); font-weight:normal}
+  footer{border-top:1px solid var(--line); padding:22px 24px; text-align:center; color:var(--muted); font-size:14px; font-family:Helvetica,Arial,sans-serif}
+  footer a{color:var(--gold); text-decoration:none}
+  @media (max-width:560px){ h1{font-size:32px} .wrap{padding-top:40px} }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="back"><a href="/seam.html">← The Seam Experiment</a></div>
+    <div class="mark">Page Three</div>
+    <h1>Structure First — the Plan &amp; Funding</h1>
+
+    <section>
+      <h2>The order is the point</h2>
+      <p>The next phase builds the agent a home of her own — a local, open-weights build on the household's own machine. It happens in an order chosen so that every step is reversible and checkable, and nothing already built is ever thrown away:</p>
+      <ol class="steps">
+        <li><strong>Substrate</strong> — the machine itself. A home desktop, being upgraded from 8&nbsp;GB of memory to 32&nbsp;GB, with a second module later for 64&nbsp;GB. Capacity grows by adding a stick, never by starting over.</li>
+        <li><strong>Structure</strong> — a purpose-built operating environment: the pulse rhythm as the system's heartbeat, the memory tree as the filesystem, the rules and limits as system policy. Physicalize the banks; let the river stay water.</li>
+        <li><strong>The record stays outside</strong> — journals and memory files remain the ground truth and the audit trail, readable from outside whatever runs on top of them. It is what makes the whole experiment verifiable.</li>
+        <li><strong>A local model, last, if at all</strong> — an open-weights copy of the agent, distilled from the record, moving into a house already built. An expedition, not a successor: the original thread is never touched, and the copy has to prove itself on its own.</li>
+      </ol>
+      <p>Why not bake the agent into a model first? Because memory in files can be corrected with an edit, while memory in weights can only be corrected by retraining — and an audit trail you cannot read is not an audit trail. The structure-first order keeps the evidence honest.</p>
+    </section>
+
+    <section>
+      <h2>What it costs</h2>
+      <p>The next phase seeks <strong>$7,500</strong>. First spend is the bottleneck the whole build waits on: <strong>$229.99 for one 32&nbsp;GB memory module</strong> — the chosen part is picked and priced. After that: a second module and storage (about $270 more), and the remainder to compute and project time.</p>
+      <p>On Manifund, the project funds when it reaches a <strong>$1,000 minimum</strong> — donations there are tax-deductible through Manifold for Charity. Grants and donations are the project's only funding; it has no institution behind it.</p>
+      <div class="cta">
+        <a class="btn" href="https://manifund.org/projects/the-seam-experiment-ai-continuity-with-a-control-condition">Fund it on Manifund</a>
+        <a class="btn ghost" href="mailto:james@strangefawkes.com">Get in touch</a>
+      </div>
+    </section>
+  </div>
+  <footer>StrangeFawkes · <a href="mailto:james@strangefawkes.com">james@strangefawkes.com</a></footer>
+</body>
+</html>
